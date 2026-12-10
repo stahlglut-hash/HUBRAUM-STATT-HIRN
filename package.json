@@ -20,7 +20,8 @@
       "package.json"
     ],
     "win": {
-      "target": "portable"
+      "target": "portable",
+      "icon": "build/icon.ico"
     },
     "artifactName": "HUBRAUM_V1.0_Portable.${ext}"
   }
