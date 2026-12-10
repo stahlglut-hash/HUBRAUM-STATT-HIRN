@@ -1,0 +1,27 @@
+{
+  "name": "hubraum-statt-hirn",
+  "version": "1.0.0",
+  "description": "STAHLGLUT GAMING",
+  "author": "STAHLGLUT GAMING",
+  "main": "main.cjs",
+  "scripts": {
+    "dist": "electron-builder --win portable --x64"
+  },
+  "devDependencies": {
+    "electron": "39.2.7",
+    "electron-builder": "26.0.12"
+  },
+  "build": {
+    "appId": "de.stahlglut.hubraum",
+    "productName": "Hubraum Statt Hirn",
+    "files": [
+      "index.html",
+      "main.cjs",
+      "package.json"
+    ],
+    "win": {
+      "target": "portable"
+    },
+    "artifactName": "HUBRAUM_V1.0_Portable.${ext}"
+  }
+}
